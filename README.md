@@ -1,4 +1,4 @@
-# SolarSathi
+# Solar Scheme
 
 Punjab solar scheme eligibility, application steps, ghar ke load ke hisab se solar size aur lithium battery calculator — Roman Urdu mein asaan guide.
 
