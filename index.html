@@ -1,0 +1,29 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar Scheme Guide Pakistan</title><meta name="description" content="Eligibility, application steps, panel sizing aur battery upgrade. Garmi se pehle sahi faisla, baghair dealer ke chakkar ke."><style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#102018;background:#f7faf7}
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #dce8dc;padding:14px 5vw;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.logo{font-weight:900;font-size:20px}.logo span{color:#0a7a42}nav a{margin-left:18px;color:#234;text-decoration:none;font-weight:600}
+.hero{padding:64px 5vw 44px;background:linear-gradient(135deg,#eafff1,#fff 55%,#e8f4ff)}
+.hero h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:10px 0;max-width:900px}
+.hero p{font-size:18px;color:#456;max-width:760px;line-height:1.6}
+.badge{display:inline-block;background:#0a7a42;color:#fff;padding:7px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.btn{display:inline-block;background:#0a7a42;color:#fff;padding:14px 22px;border-radius:14px;text-decoration:none;font-weight:800;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:#102018}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:28px 5vw}
+.card{background:#fff;border:1px solid #e0eae0;border-radius:20px;padding:24px;box-shadow:0 10px 30px rgba(0,60,30,.06)}
+.card h3{margin-top:0}.tool{margin:10px 5vw 40px;background:#fff;border-radius:24px;padding:28px;border:1px solid #e0eae0}
+label{display:block;font-weight:700;margin:14px 0 6px}input,select,textarea{width:100%;padding:13px;border:1px solid #cbd8cb;border-radius:12px;font-size:16px}
+.result{margin-top:18px;background:#eafff1;border-radius:16px;padding:18px;font-size:18px;line-height:1.6}
+footer{padding:30px 5vw;background:#102018;color:#dfeee2}footer a{color:#8ff0b3}
+@media(max-width:640px){nav{display:none}.hero{padding-top:42px}}
+</style></head><body>
+<header><div class="logo">PK <span>Solar Guide</span></div><nav><a href="#services">Services</a><a href="#tool">Free Tool</a><a href="#guide">Guide</a></nav></header>
+<section class="hero"><span class="badge">Pakistan ke liye • Roman Urdu • Free</span><h1>Solar scheme aur lithium battery — asaan guide</h1><p>Eligibility, application steps, panel sizing aur battery upgrade. Garmi se pehle sahi faisla, baghair dealer ke chakkar ke.</p></section>
+<section id="services" class="grid"><article class="card"><h3>Scheme Eligibility</h3><p>Punjab/CM solar scheme ke liye kon apply kar sakta hai.</p></article><article class="card"><h3>Application Steps</h3><p>Documents aur online apply ka clear tareeqa.</p></article><article class="card"><h3>Lithium Battery</h3><p>Lead-acid se upgrade kab faidemand hai.</p></article><article class="card"><h3>Installed Cost</h3><p>Panel + inverter + battery ka asal kharcha.</p></article></section>
+<section id="tool" class="tool"><h2>Free Tool — abhi try karein</h2><label>Ghar ka load (watts)</label><input id="load" type="number" value="1500">
+<label>Backup kitne ghantay chahiye?</label><input id="hrs" type="number" value="4">
+<p><button class="btn" onclick="calc()">System size calculate karein</button></p><div class="result" id="out">Result yahan ayega.</div></section>
+<section id="guide" class="grid"><article class="card"><h3>Kaise kaam karta hai?</h3><p>1) Apni detail likhein. 2) Tool se foran result lein. 3) Agla step clear guide se follow karein.</p></article>
+<article class="card"><h3>Zaroori note</h3><p>Ye independent guide/service hai, government ki official website nahi. Final maloomat hamesha official source se confirm karein.</p></article></section>
+<footer><b>PK <span>Solar Guide</span></b><p>Pakistan ke logon ke liye asaan Roman Urdu maloomat.</p></footer>
+<script>function calc(){let l=+load.value,h=+hrs.value;let kw=Math.ceil(l/800*10)/10;let kwh=(l*h/1000).toFixed(1);
+out.innerHTML='Takreeban <b>'+kw+' kW solar</b> aur <b>'+kwh+' kWh lithium battery</b> chahiye hogi. Final size bijli bill aur chhat dekh kar confirm karein.'}</script></body></html>
